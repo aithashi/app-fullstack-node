@@ -1,0 +1,12 @@
+Open terminal -> bash mode
+
+====================== To test GET (getAll)
+curl http://localhost:4000/tasks
+
+====================== To Test POST
+curl -X POST http://localhost:4000/tasks \
+  -H "Content-Type: application/json" \
+  -d '{"title":"Learn Node"}'
+
+====================== To test PUT
+curl -X PUT http://localhost:4000/tasks/1767105897367   -H "Content-Type: application/json"   -d '{"title":"Learn Node with my extra details", "completed": false, "description": "Editing with marking the task as not completed" }'
